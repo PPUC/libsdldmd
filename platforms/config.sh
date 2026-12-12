@@ -11,7 +11,7 @@ set -e
 # since vpinball's plugins run in the same process -- and this value is only
 # the default for building libsdldmd on its own.
 SDL_SHA="${SDL_SHA:-829a65d769d935c4852f8159e964312c0957260a}"
-LIBDMDUTIL_SHA=a6bfd2ff8066ce0b369b0b1a1a2e2069d719c0df
+LIBDMDUTIL_SHA=120d0ca20339cc581c435ebfa5a8cee88b1cb522
 
 PROJECT_SOURCE_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)"
 
