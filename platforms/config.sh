@@ -10,7 +10,7 @@ set -e
 # revision it is building everything else against -- ppuc takes vpinball's,
 # since vpinball's plugins run in the same process -- and this value is only
 # the default for building libsdldmd on its own.
-SDL_SHA="${SDL_SHA:-829a65d769d935c4852f8159e964312c0957260a}"
+SDL_SHA="${SDL_SHA:-4efb4a0d95e8187a77f2574d197e6843e483c5bf}"
 LIBDMDUTIL_SHA=c5d4ce3bd4422af828a16513118a76df5a85883a
 
 PROJECT_SOURCE_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)"
